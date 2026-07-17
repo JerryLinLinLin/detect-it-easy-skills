@@ -1,0 +1,4 @@
+interface:
+  display_name: "Detect It Easy for Windows"
+  short_description: "Use diec.exe for Windows file identification"
+  default_prompt: "Use $detect-it-easy-windows to identify this file with diec.exe and return structured results."
