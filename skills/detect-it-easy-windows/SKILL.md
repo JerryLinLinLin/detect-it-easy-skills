@@ -17,6 +17,15 @@ Use this as a jump-to syntax reference, not a fixed procedure. `diec.exe` reads 
 launch it. Treat the installed binary's `--help` as the final authority because prerelease switches
 can change.
 
+## Install the dependency
+
+Install the official WinGet package, open a new terminal, and verify the CLI:
+
+```powershell
+winget install --id horsicq.DIE-engine --exact --source winget
+diec.exe --version
+```
+
 ## Runtime assumption
 
 Assume WinGet package `horsicq.DIE-engine` is installed and `diec.exe` is available on `PATH`.

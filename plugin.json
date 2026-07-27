@@ -1,0 +1,20 @@
+{
+  "name": "detect-it-easy-windows",
+  "version": "0.2.0",
+  "description": "Identify Windows binaries, packers, compilers, and file formats with Detect It Easy.",
+  "author": {
+    "name": "JerryLinLinLin",
+    "url": "https://github.com/JerryLinLinLin"
+  },
+  "homepage": "https://github.com/JerryLinLinLin/detect-it-easy-skills",
+  "repository": "https://github.com/JerryLinLinLin/detect-it-easy-skills",
+  "license": "MIT",
+  "keywords": [
+    "detect-it-easy",
+    "binary-analysis",
+    "packer",
+    "windows"
+  ],
+  "category": "Security",
+  "skills": "./skills/"
+}
