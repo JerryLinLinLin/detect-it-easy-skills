@@ -28,6 +28,7 @@
     ],
     "websiteURL": "https://github.com/JerryLinLinLin/detect-it-easy-skills",
     "brandColor": "#4E9AAB",
+    "logo": "./assets/icon.svg",
     "defaultPrompt": "Identify and triage this file with Detect It Easy."
   }
 }
